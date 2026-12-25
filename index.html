@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Malayalam Typing Test — speed and accuracy in Malayalam, English and Arabic</title>
+<meta name="description" content="Free typing speed test for Malayalam (മലയാളം), English and Arabic. Counts letters correctly for Malayalam and Arabic scripts, shows WPM and accuracy, and keeps your history.">
+<link rel="stylesheet" href="styles.css"></head>
+<body>
+<header class="top"><h1>Typing Test</h1><p>മലയാളം · English · العربية</p></header>
+<main>
+<section class="card">
+  <div class="row">
+    <label class="field">Language<select id="lang"><option value="ml">മലയാളം Malayalam</option><option value="en">English</option><option value="ar">العربية Arabic</option></select></label>
+    <label class="field">Time<select id="time"><option value="30">30 seconds</option><option value="60" selected>1 minute</option><option value="120">2 minutes</option><option value="0">Until the text is done</option></select></label>
+    <button id="new" type="button">New text</button>
+    <span class="big" id="clock" style="font-size:1.6rem;font-weight:700" aria-live="off">1:00</span>
+  </div>
+  <div id="target" aria-label="Text to type"></div>
+  <label class="field">Type here (the timer starts with your first letter)<textarea id="typed" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea></label>
+  <p class="note">For Malayalam or Arabic, switch your keyboard first: on a phone add the language in Gboard or the iPhone keyboard; on Windows add it in Settings › Time &amp; language › Language.</p>
+</section>
+<section class="card"><h2>Result</h2><div class="stats" id="stats"></div><p class="note" id="msg"></p></section>
+<section class="card"><h2>Your progress</h2><div class="bars" id="bars" aria-label="Recent speeds"></div><p class="note" id="best"></p><button id="clear" type="button">Clear history</button></section>
+</main>
+<footer class="note">Built by Faijas Thacharakkal · <a href="https://github.com/itsmefaijas/malayalam-typing-test">Source on GitHub</a> · MIT</footer>
+<script src="typing.js"></script><script src="app.js"></script>
+</body></html>
