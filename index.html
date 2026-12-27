@@ -17,17 +17,25 @@
 <main>
 <section class="card">
   <div class="row">
-    <label class="field">Language<select id="lang"><option value="ml">മലയാളം Malayalam</option><option value="en">English</option><option value="ar">العربية Arabic</option></select></label>
+    <label class="field">Language<select id="lang"><option value="ml">മലയാളം Malayalam</option><option value="en">English</option><option value="ar">العربية Arabic</option><option value="num">Numbers and symbols</option></select></label>
     <label class="field">Time<select id="time"><option value="30">30 seconds</option><option value="60" selected>1 minute</option><option value="120">2 minutes</option><option value="0">Until the text is done</option></select></label>
     <button id="new" type="button">New text</button>
     <span class="big" id="clock" style="font-size:1.6rem;font-weight:700" aria-live="off">1:00</span>
   </div>
+  <div class="row"><label class="field"><span><input id="strict" type="checkbox"> Strict mode (fix each mistake before going on)</span></label></div>
+  <details class="own"><summary>Practise my own text</summary>
+    <label class="field">Paste or type any passage<textarea id="custom" rows="3" placeholder="A paragraph from a book, a message you send often, exam practice text…"></textarea></label>
+    <button id="useCustom" type="button">Practise this text</button>
+  </details>
   <div id="target" aria-label="Text to type"></div>
   <label class="field">Type here (the timer starts with your first letter)<textarea id="typed" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea></label>
   <p class="note">For Malayalam or Arabic, switch your keyboard first: on a phone add the language in Gboard or the iPhone keyboard; on Windows add it in Settings › Time &amp; language › Language.</p>
 </section>
-<section class="card"><h2>Result</h2><div class="stats" id="stats"></div><p class="note" id="msg"></p></section>
-<section class="card"><h2>Your progress</h2><div class="bars" id="bars" aria-label="Recent speeds"></div><p class="note" id="best"></p><button id="clear" type="button">Clear history</button></section>
+<section class="card"><h2>Result</h2><div class="stats" id="stats"></div><p class="note" id="msg"></p>
+  <div id="weakBox" hidden><h3>Letters to practise</h3><div class="weak" id="weak"></div><button id="drill" type="button">Practise these letters</button></div>
+  <div class="row" id="shareRow" hidden><button id="share" type="button">Copy my result</button><a class="btnlink" id="wa" href="#" target="_blank" rel="noopener">Share on WhatsApp</a></div>
+</section>
+<section class="card"><h2>Your progress</h2><div class="bars" id="bars" aria-label="Recent speeds"></div><p class="note" id="best"></p><p class="streak" id="streak"></p><button id="clear" type="button">Clear history</button></section>
 </main>
 <footer class="note">Built by Faijas Thacharakkal · <a href="https://github.com/itsmefaijas/malayalam-typing-test">Source on GitHub</a> · MIT · <a href="https://github.com/itsmefaijas">More projects</a></footer>
 <script src="typing.js"></script><script src="app.js"></script>

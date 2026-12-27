@@ -98,3 +98,9 @@ footer a{color:var(--blue);font-weight:600}
 #typed{width:100%;font-size:1.3rem;min-height:5rem;font-family:"Noto Sans Malayalam","Noto Naskh Arabic","Segoe UI",system-ui,sans-serif}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(7rem,1fr));gap:.5rem}.stats div{background:rgba(127,127,127,.1);border-radius:.5rem;padding:.5rem;text-align:center}.stats b{display:block;font-size:1.6rem}
 .bars{display:flex;align-items:flex-end;gap:3px;height:6rem;border-bottom:1px solid rgba(127,127,127,.4)}.bars span{flex:1;background:#1E9FE6;border-radius:.2rem .2rem 0 0;min-width:4px}
+
+/* v3 features */
+.own{margin:.6rem 0}.own summary{cursor:pointer;font-weight:600;color:var(--blue)}
+.weak{display:flex;flex-wrap:wrap;gap:.4rem;margin:.4rem 0 .8rem}.weak span{border:1px solid var(--err);border-radius:10px;padding:.3rem .7rem;font-size:1.3rem}.weak small{font-size:.75rem;color:var(--muted)}
+.streak{font-weight:600}
+.btnlink{display:inline-flex;align-items:center;border:1px solid var(--line);border-radius:var(--r-sm);padding:.6rem 1rem;color:var(--text);text-decoration:none;font-weight:600}
