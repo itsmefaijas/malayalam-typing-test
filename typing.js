@@ -34,7 +34,7 @@
       'الطريق إلى صحار جميل في الصباح الباكر.'
     ],
     num: [
-      'Invoice #2047: 3 items at OMR 12.500 each = OMR 37.500 (5% VAT extra).',
+      'Invoice #2047: 3 items at RO 12.500 each = RO 37.500 (5% VAT extra).',
       'Call +968 9123 4567 between 8:00 and 17:30, Sunday to Thursday.',
       'Order 15 boxes @ 2.25 each; total 33.75 plus 10% delivery = 37.13.',
       'Room 4B, Floor 12, Building 7/3, Way 2210, P.O. Box 311, PC 322.',
